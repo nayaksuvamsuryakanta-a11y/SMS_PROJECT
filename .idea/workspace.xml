@@ -54,7 +54,7 @@
     &quot;last_opened_file_path&quot;: &quot;C:/Users/DELL/OneDrive/Desktop/SMS_PROJECT&quot;
   }
 }</component>
-  <component name="RunManager" selected="Python.tests">
+  <component name="RunManager" selected="Python.main">
     <configuration name="main" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="SMS_PROJECT" />
       <option name="ENV_FILES" value="" />
@@ -103,8 +103,8 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Python.tests" />
         <item itemvalue="Python.main" />
+        <item itemvalue="Python.tests" />
       </list>
     </recent_temporary>
   </component>
